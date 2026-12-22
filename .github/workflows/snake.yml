@@ -19,7 +19,8 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: Kishalay15
-          outputs: dist/github-contribution-grid-snake.svg
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#fe8019&color_dots=#282828,#504945,#928374,#b8bb26,#fabd2f
 
       - name: Push snake to output branch
         uses: crazy-max/ghaction-github-pages@v3
