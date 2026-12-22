@@ -15,6 +15,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v3
 
+      - run: mkdir -p dist
+
       - name: Generate snake animation
         uses: Platane/snk@v3
         with:
