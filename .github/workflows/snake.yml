@@ -23,11 +23,12 @@ jobs:
           github_user_name: Kishalay15
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#fe8019&color_dots=#161b22,#504945,#928374,#b8bb26,#fabd2f
+            dist/github-contribution-grid-snake-light.svg?color_snake=#d65d0e&color_dots=#ebdbb2,#d5c4a1,#98971a,#d79921,#af3a03
 
       - name: Render public language stats
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 .github/languages.py > dist/languages.svg
+        run: python3 .github/languages.py --out-dir dist
 
       - name: Push snake to output branch
         uses: crazy-max/ghaction-github-pages@v3
