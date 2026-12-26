@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 158" width="840" height="158" font-family="monospace" font-size="16" fill="#ebdbb2">
+<rect width="840" height="158" fill="#0d1117"/>
+<text y="19" fill="#8ec07c" font-weight="bold"><tspan fill="#fe8019">❯ </tspan>cat ~/stats/language-share.txt</text>
+<text x="0" y="53">Jupyter</text>
+<path fill="#8ec07c" d="M165 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M175 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M185 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M195 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M205 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M215 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M225 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M235 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M245 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M255 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M265 50l2 -6h8l-2 6z"/>
+<text x="399" y="53" text-anchor="end">34.29%</text>
+<text x="435" y="53">JavaScript</text>
+<path fill="#8ec07c" d="M600 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M610 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M620 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M630 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M640 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M650 50l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M660 50l2 -6h8l-2 6z"/>
+<text x="834" y="53" text-anchor="end">22.09%</text>
+<text x="0" y="84">Rust</text>
+<path fill="#8ec07c" d="M165 81l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M175 81l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M185 81l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M195 81l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M205 81l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M215 81l2 -6h8l-2 6z"/>
+<text x="399" y="84" text-anchor="end">19.17%</text>
+<text x="435" y="84">TypeScript</text>
+<path fill="#8ec07c" d="M600 81l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M610 81l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M620 81l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M630 81l2 -6h8l-2 6z"/>
+<text x="834" y="84" text-anchor="end">12.51%</text>
+<text x="0" y="115">Java</text>
+<path fill="#8ec07c" d="M165 112l2 -6h8l-2 6z"/>
+<path fill="#8ec07c" d="M175 112l2 -6h8l-2 6z"/>
+<text x="399" y="115" text-anchor="end">5.30%</text>
+<text x="435" y="115">HTML</text>
+<path fill="#8ec07c" d="M600 112l2 -6h8l-2 6z"/>
+<text x="834" y="115" text-anchor="end">2.80%</text>
+<text x="0" y="146">Kotlin</text>
+<path fill="#8ec07c" d="M165 143l2 -6h8l-2 6z"/>
+<text x="399" y="146" text-anchor="end">1.97%</text>
+<text x="435" y="146">CSS</text>
+<path fill="#8ec07c" d="M600 143l2 -6h8l-2 6z"/>
+<text x="834" y="146" text-anchor="end">0.95%</text>
+</svg>
